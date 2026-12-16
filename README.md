@@ -38,7 +38,7 @@
 
 ## 법적 고지
 
-© 2026 그래피(유한책임회사 그래피디자인). All rights reserved.
+© 2026 Knilnadda Co. (큰일났다 컴퍼니). All rights reserved.
 코코아빌더·코코아플랜트·코코아모바일 사용은 [이용약관](https://cocoabuilder.app/terms)과 [개인정보 처리방침](https://cocoabuilder.app/privacy)을 따릅니다. 이 저장소의 글은 공개되어 있지만, 오픈소스 라이선스를 부여하지 않습니다.
 
 ---
@@ -56,4 +56,4 @@
 - Download: [cocoabuilder.app](https://cocoabuilder.app) (sign in to download · latest **0.9.90**). Pricing is not decided yet; we are not taking payments.
 - Report a bug or request a feature: [open an issue](https://github.com/mondo-grafy/cocoa/issues/new/choose). Report security issues privately: [SECURITY.md](SECURITY.md).
 
-© 2026 GRAFY (GRAFY Design LLC). All rights reserved. Use of Cocoa is governed by the [Terms of Service](https://cocoabuilder.app/terms).
+© 2026 Knilnadda Co. All rights reserved. Use of Cocoa is governed by the [Terms of Service](https://cocoabuilder.app/terms).
