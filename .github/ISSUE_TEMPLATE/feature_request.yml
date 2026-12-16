@@ -1,0 +1,26 @@
+name: 기능 제안 · Feature request
+description: 이런 게 있으면 좋겠어요 / Suggest an idea
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 때 불편한가요 · What problem are you trying to solve
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 이렇게 되면 좋겠어요 · What you would like
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 어디에 · Where
+      multiple: true
+      options:
+        - 코코아플랜트(컴퓨터) · Cocoa Plant (desktop)
+        - 코코아모바일(아이폰) · Cocoa Mobile (iPhone)
+        - 다른 컴퓨터 잇기 · Connecting another computer
+        - 기타 · Other

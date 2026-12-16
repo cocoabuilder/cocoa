@@ -1,0 +1,80 @@
+name: 버그 신고 · Bug report
+description: 코코아가 생각대로 동작하지 않을 때 / Something is not working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        알려 주셔서 고맙습니다. 화면을 붙일 때는 계정·토큰·비밀번호·회사 코드가 보이지 않게 가려 주세요.
+        Thanks for the report. Please hide accounts, tokens, passwords and private code in screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: 코코아플랜트 판 · Cocoa Plant version
+      description: 예) 0.9.90
+    validations:
+      required: true
+  - type: dropdown
+    id: computer
+    attributes:
+      label: 컴퓨터 · Computer
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - 기타 · Other
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: 어디서 생겼나요 · Where did it happen
+      multiple: true
+      options:
+        - 코코아플랜트(컴퓨터) · Cocoa Plant (desktop)
+        - 코코아모바일(아이폰) · Cocoa Mobile (iPhone)
+        - 다른 컴퓨터 잇기 · Connecting another computer
+        - 설치·업데이트 · Install / update
+        - 로그인·계정 · Sign-in / account
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: 쓰던 AI · Agent
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+        - Gemini CLI
+        - OpenCode
+        - 해당 없음 · Not related
+  - type: input
+    id: phone
+    attributes:
+      label: 휴대폰 기종·iOS 판 · Phone model and iOS version
+      description: 코코아모바일에서 생겼다면 적어 주세요. 예) iPhone 15 Pro · iOS 26.1
+  - type: textarea
+    id: what
+    attributes:
+      label: 무슨 일이 있었나요 · What happened
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 다시 겪는 순서 · Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 모습 · What you expected
+  - type: textarea
+    id: screens
+    attributes:
+      label: 화면·영상 · Screenshots or video
+      description: 끌어다 놓으면 붙습니다. / Drag and drop to attach.
