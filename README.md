@@ -61,7 +61,7 @@
 
 ## English
 
-<p align="center"><img src="assets/banner-en.jpg" width="760" alt="Cocoa — run your agents, check from your phone."></p>
+<p align="center"><img src="assets/banner-en.jpg" width="760" alt="It's raining. You'd have missed it. Run nine agents on one screen, and keep them moving from your phone after you walk away."></p>
 
 **Run nine coding agents on one screen, and keep them moving from your phone after you walk away.**
 
