@@ -5,7 +5,7 @@
 <p align="center"><b>일은 코코아에 맡기고, 확인은 휴대폰으로.</b><br>
 여러 AI 코딩 에이전트를 한 화면에서 돌리고, 자리를 떠난 뒤에도 휴대폰에서 이어서 확인하고 지시하세요.</p>
 
-<p align="center"><a href="https://cocoabuilder.app">cocoabuilder.app</a> · <a href="#english">English</a> · <a href="CHANGELOG.md">변경 기록</a> · <a href="https://github.com/mondo-grafy/cocoa/issues/new/choose">버그 신고·기능 제안</a></p>
+<p align="center"><a href="https://cocoabuilder.app">cocoabuilder.app</a> · <a href="#english">English</a> · <a href="CHANGELOG.md">변경 기록</a> · <a href="https://github.com/cocoabuilder/cocoa/issues/new/choose">버그 신고·기능 제안</a></p>
 
 <p align="center"><img src="assets/banner-ko.jpg" width="760" alt="비 오는 줄, 모르셨죠? 이제 모니터 앞을 지키지 마세요. 일은 코코아에 맡기고, 확인은 휴대폰으로."></p>
 
@@ -48,8 +48,8 @@
 
 ## 문제를 알려 주실 때
 
-- **버그·기능 제안**: [이슈 열기](https://github.com/mondo-grafy/cocoa/issues/new/choose) — 양식에 판 번호와 기기를 적어 주시면 빨리 찾습니다.
-- **보안 취약점**: 공개 이슈 말고 [비공개 신고](https://github.com/mondo-grafy/cocoa/security/advisories/new)로 보내 주세요. 자세한 내용은 [SECURITY.md](SECURITY.md).
+- **버그·기능 제안**: [이슈 열기](https://github.com/cocoabuilder/cocoa/issues/new/choose) — 양식에 판 번호와 기기를 적어 주시면 빨리 찾습니다.
+- **보안 취약점**: 공개 이슈 말고 [비공개 신고](https://github.com/cocoabuilder/cocoa/security/advisories/new)로 보내 주세요. 자세한 내용은 [SECURITY.md](SECURITY.md).
 - 화면을 붙일 때는 계정·토큰·비밀번호·회사 코드가 보이지 않게 가려 주세요.
 
 ## 법적 고지
@@ -80,6 +80,6 @@
 - **Cocoa Mobile** (iPhone) — pick up the conversations you started on your computer, by text or voice. Available from December 25.
 - Supported agents: **Claude Code · Codex · Gemini CLI · OpenCode**.
 - Download: [cocoabuilder.app](https://cocoabuilder.app) (no sign-in needed · latest **0.9.90**). Pricing is not decided yet; we are not taking payments.
-- Report a bug or request a feature: [open an issue](https://github.com/mondo-grafy/cocoa/issues/new/choose). Report security issues privately: [SECURITY.md](SECURITY.md).
+- Report a bug or request a feature: [open an issue](https://github.com/cocoabuilder/cocoa/issues/new/choose). Report security issues privately: [SECURITY.md](SECURITY.md).
 
 © 2026 Knilnadda Co. All rights reserved. Use of Cocoa is governed by the [Terms of Service](https://cocoabuilder.app/terms).
