@@ -44,7 +44,7 @@
 | Windows · macOS | [cocoabuilder.app](https://cocoabuilder.app) 에서 바로 받기 (최신 판 **0.9.90**) |
 | iPhone | 코코아모바일은 12월 25일부터 받을 수 있습니다 |
 
-요금은 아직 정해지지 않았고, 지금은 결제를 받지 않습니다.
+요금제는 무료 · 플러스(월 9,900원) · 프로(월 20,000원) · 엔터프라이즈(문의) 넷입니다(부가세 포함 · 연간은 10개월 값). 지금은 전체 무료 베타테스트 중이라 모든 기능을 무료로 쓰며, 유료 전환은 30일 전에 미리 알려 드립니다. 자세한 내용은 [요금](https://cocoabuilder.app/#pricing)에서 볼 수 있습니다.
 
 ## 문제를 알려 주실 때
 
@@ -79,7 +79,7 @@
 - **Cocoa Plant** (Windows · macOS) — split one window into up to nine panes and run a different agent in each. Click an element in the built-in browser and it lands in your prompt.
 - **Cocoa Mobile** (iPhone) — pick up the conversations you started on your computer, by text or voice. Available from December 25.
 - Supported agents: **Claude Code · Codex · Gemini CLI · OpenCode**.
-- Download: [cocoabuilder.app](https://cocoabuilder.app) (no sign-in needed · latest **0.9.90**). Pricing is not decided yet; we are not taking payments.
+- Download: [cocoabuilder.app](https://cocoabuilder.app) (no sign-in needed · latest **0.9.90**). Plans: Free · Plus ₩9,900/month · Pro ₩20,000/month · Enterprise (contact us), VAT included — yearly plans cost 10 months' price. Everything is free during the open beta, and we will tell you 30 days before paid plans start ([pricing](https://cocoabuilder.app/en/#pricing)).
 - Report a bug or request a feature: [open an issue](https://github.com/cocoabuilder/cocoa/issues/new/choose). Report security issues privately: [SECURITY.md](SECURITY.md).
 
 © 2026 Knilnadda Co. All rights reserved. Use of Cocoa is governed by the [Terms of Service](https://cocoabuilder.app/terms).
