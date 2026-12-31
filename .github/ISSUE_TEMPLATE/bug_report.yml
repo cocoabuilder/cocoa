@@ -10,7 +10,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: 코코아플랜트 판 · Cocoa Plant version
+      label: 코코아 플랜트 판 · Cocoa Plant version
       description: 예) 0.9.99
     validations:
       required: true
@@ -33,8 +33,8 @@ body:
       label: 어디서 생겼나요 · Where did it happen
       multiple: true
       options:
-        - 코코아플랜트(컴퓨터) · Cocoa Plant (desktop)
-        - 코코아모바일(아이폰) · Cocoa Mobile (iPhone)
+        - 코코아 플랜트(컴퓨터) · Cocoa Plant (desktop)
+        - 코코아(아이폰) · Cocoa (iPhone)
         - 다른 컴퓨터 잇기 · Connecting another computer
         - 설치·업데이트 · Install / update
         - 로그인·계정 · Sign-in / account
@@ -55,7 +55,7 @@ body:
     id: phone
     attributes:
       label: 휴대폰 기종·iOS 판 · Phone model and iOS version
-      description: 코코아모바일에서 생겼다면 적어 주세요. 예) iPhone 15 Pro · iOS 26.1
+      description: 아이폰 앱에서 생겼다면 적어 주세요. 예) iPhone 15 Pro · iOS 26.1
   - type: textarea
     id: what
     attributes:
