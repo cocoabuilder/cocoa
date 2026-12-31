@@ -11,7 +11,7 @@ body:
     id: version
     attributes:
       label: 코코아플랜트 판 · Cocoa Plant version
-      description: 예) 0.9.90
+      description: 예) 0.9.99
     validations:
       required: true
   - type: dropdown
@@ -23,6 +23,7 @@ body:
         - Windows 10
         - macOS (Apple Silicon)
         - macOS (Intel)
+        - Linux (x64)
         - 기타 · Other
     validations:
       required: true

@@ -5,6 +5,14 @@
 <p align="center"><b>일은 코코아에 맡기고, 확인은 휴대폰으로.</b><br>
 여러 AI 코딩 에이전트를 한 화면에서 돌리고, 자리를 떠난 뒤에도 휴대폰에서 이어서 확인하고 지시하세요.</p>
 
+<p align="center">
+<a href="https://github.com/cocoabuilder/cocoa/releases/latest"><img src="https://img.shields.io/github/v/release/cocoabuilder/cocoa?label=release&labelColor=333333&color=FFE100" alt="최신 판"></a>
+<a href="https://cocoabuilder.app/install/"><img src="https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20WSL%20%7C%20Linux-333333" alt="macOS, Windows, WSL, Linux"></a>
+<a href="https://cocoabuilder.app"><img src="https://img.shields.io/badge/open%20beta-free-3DA639?labelColor=333333" alt="지금은 전체 무료 베타"></a>
+</p>
+
+<h3 align="center"><a href="https://cocoabuilder.app/get/mac?from=github">Mac 받기</a> &nbsp;·&nbsp; <a href="https://cocoabuilder.app/get/windows?from=github">Windows 받기</a> &nbsp;·&nbsp; <a href="#설치--install">명령 한 줄로 설치</a></h3>
+
 <p align="center"><a href="https://cocoabuilder.app">cocoabuilder.app</a> · <a href="#english">English</a> · <a href="CHANGELOG.md">변경 기록</a> · <a href="https://github.com/cocoabuilder/cocoa/issues/new/choose">버그 신고·기능 제안</a></p>
 
 <p align="center"><img src="assets/banner-ko.jpg" width="760" alt="비 오는 줄, 모르셨죠? 이제 모니터 앞을 지키지 마세요. 일은 코코아에 맡기고, 확인은 휴대폰으로."></p>
@@ -13,6 +21,56 @@
 > 코코아의 제품 소스 코드는 이 저장소에 없으며 공개하지 않습니다.
 
 ---
+
+## 설치 · Install
+
+명령 한 줄이면 최신 판이 설치됩니다. 로그인도, 관리자 비밀번호도 필요 없습니다.<br>
+One command installs the newest version. No sign-in and no administrator password.
+
+### macOS
+
+```bash
+curl -fsSL https://cocoabuilder.app/install.sh | sh
+```
+
+### Windows (PowerShell)
+
+```powershell
+irm https://cocoabuilder.app/install.ps1 | iex
+```
+
+### WSL
+
+```bash
+curl -fsSL https://cocoabuilder.app/install.sh | sh
+```
+
+WSL 터미널에서 실행하면 윈도우 앱으로 설치되고, 앱 안에서 WSL을 그대로 엽니다.<br>
+Run it in your WSL terminal. It installs the Windows app, which opens WSL directly.
+
+### Linux (베타 · beta)
+
+```bash
+curl -fsSL https://cocoabuilder.app/install.sh | sh
+```
+
+x64 AppImage를 설치합니다(우분투 24.04에서 확인). `cocoa-plant` 로 실행하세요. 처음 켤 때 «WSL 을 찾지 못했습니다» 창이 뜨면 «다시 보지 않기»를 누르면 됩니다.<br>
+Installs the x64 AppImage (checked on Ubuntu 24.04). Start it with `cocoa-plant`. If a notice about WSL appears on first launch, choose the second button to dismiss it for good.
+
+### 설치 파일 · Installers
+
+| 컴퓨터 · Computer | 최신 판 받기 · Latest |
+|---|---|
+| macOS 12+ · Apple silicon | [Cocoa for Mac (DMG)](https://cocoabuilder.app/get/mac?from=github) |
+| macOS 12+ · Intel | [Cocoa for Mac, Intel (DMG)](https://cocoabuilder.app/get/mac-intel?from=github) |
+| Windows 10 · 11 (x64) | [Cocoa for Windows (EXE)](https://cocoabuilder.app/get/windows?from=github) |
+| Linux x64 (베타 · beta) | [Cocoa for Linux (AppImage)](https://cocoabuilder.app/get/linux?from=github) |
+
+- 설치 명령은 받은 파일이 저희가 올린 그대로인지 확인한 뒤에만 설치합니다. 맥은 애플 공증 서명을, 윈도우와 리눅스는 SHA-512 값을 견줍니다. 내용은 [install.sh](https://cocoabuilder.app/install.sh) · [install.ps1](https://cocoabuilder.app/install.ps1) 에서 볼 수 있습니다.<br>The commands install only after checking the file: Apple notarization on macOS, SHA-512 on Windows and Linux.
+- 코코아가 켜져 있으면 앱을 끄지 않고 멈춥니다. 앱을 종료한 뒤 다시 실행해 주세요.<br>If Cocoa is running, the command stops without closing it. Quit the app and run it again.
+- 윈도우에서 EXE로 설치할 때 «PC 보호» 화면이 뜨면 «추가 정보 → 실행»을 눌러 주세요.<br>If Windows shows a SmartScreen notice for the EXE, choose “More info”, then “Run anyway”.
+
+**휴대폰 · Phone** — iPhone용 코코아모바일은 1월 초 출시 예정입니다. Cocoa Mobile for iPhone is planned for early January.
 
 ## 휴대폰에서 이렇게 이어서 해요
 
@@ -28,7 +86,7 @@
 
 | | 앱 | 하는 일 |
 |---|---|---|
-| 컴퓨터 | **코코아플랜트** (Windows · macOS) | 한 창을 최대 아홉 칸으로 나눠 칸마다 다른 AI를 띄웁니다. 앱 안 브라우저에서 고칠 곳을 누르면 그 부분이 AI에게 보낼 글에 담깁니다. |
+| 컴퓨터 | **코코아플랜트** (macOS · Windows · Linux 베타) | 한 창을 최대 아홉 칸으로 나눠 칸마다 다른 AI를 띄웁니다. 앱 안 브라우저에서 고칠 곳을 누르면 그 부분이 AI에게 보낼 글에 담깁니다. |
 | 휴대폰 | **코코아모바일** (iPhone) | 컴퓨터에서 맡긴 대화를 휴대폰에서 이어 확인하고 지시합니다. 말로 지시하고, 승인이 필요한 일도 휴대폰에서 처리합니다. |
 
 <p><img src="assets/ai-claude.svg" height="36" alt="Claude Code">&nbsp;&nbsp;<img src="assets/ai-openai.svg" height="36" alt="Codex">&nbsp;&nbsp;<img src="assets/ai-googlegemini.svg" height="36" alt="Gemini CLI">&nbsp;&nbsp;<img src="assets/ai-opencode.svg" height="36" alt="OpenCode"></p>
@@ -37,14 +95,9 @@
 - 칸 안에서 `cocoa` 명령으로 칸 나누기, 다른 칸에 일 넘기기, 웹 열기를 합니다. AI도 같은 명령을 씁니다.
 - 껐다 켜도 칸 배치와 대화가 그대로 남습니다.
 
-## 받기
+## 요금
 
-| 기기 | 받는 곳 |
-|---|---|
-| Windows · macOS | [cocoabuilder.app](https://cocoabuilder.app) 에서 바로 받기 (최신 판 **0.9.90**) |
-| iPhone | 코코아모바일은 12월 25일부터 받을 수 있습니다 |
-
-요금제는 무료 · 플러스(월 9,900원) · 프로(월 20,000원) · 엔터프라이즈(문의) 넷입니다(부가세 포함 · 연간은 10개월 값). 지금은 전체 무료 베타테스트 중이라 모든 기능을 무료로 쓰며, 유료 전환은 30일 전에 미리 알려 드립니다. 자세한 내용은 [요금](https://cocoabuilder.app/#pricing)에서 볼 수 있습니다.
+지금은 전체 무료 베타테스트 중이라 모든 기능을 무료로 씁니다. 유료 전환은 30일 전에 미리 알려 드립니다.
 
 ## 문제를 알려 주실 때
 
@@ -76,10 +129,11 @@
 </tr>
 </table>
 
-- **Cocoa Plant** (Windows · macOS) — split one window into up to nine panes and run a different agent in each. Click an element in the built-in browser and it lands in your prompt.
-- **Cocoa Mobile** (iPhone) — pick up the conversations you started on your computer, by text or voice. Available from December 25.
+- **Cocoa Plant** (macOS · Windows · Linux beta) — split one window into up to nine panes and run a different agent in each. Click an element in the built-in browser and it lands in your prompt.
+- **Cocoa Mobile** (iPhone) — pick up the conversations you started on your computer, by text or voice. Planned for early January.
 - Supported agents: **Claude Code · Codex · Gemini CLI · OpenCode**.
-- Download: [cocoabuilder.app](https://cocoabuilder.app) (no sign-in needed · latest **0.9.90**). Plans: Free · Plus ₩9,900/month · Pro ₩20,000/month · Enterprise (contact us), VAT included — yearly plans cost 10 months' price. Everything is free during the open beta, and we will tell you 30 days before paid plans start ([pricing](https://cocoabuilder.app/en/#pricing)).
+- Install: [one command for macOS, Windows, WSL or Linux](#설치--install), or download from [cocoabuilder.app](https://cocoabuilder.app/en/install/).
+- Everything is free during the open beta. We will tell you 30 days before paid plans start.
 - Report a bug or request a feature: [open an issue](https://github.com/cocoabuilder/cocoa/issues/new/choose). Report security issues privately: [SECURITY.md](SECURITY.md).
 
 © 2026 Knilnadda Co. All rights reserved. Use of Cocoa is governed by the [Terms of Service](https://cocoabuilder.app/terms).
