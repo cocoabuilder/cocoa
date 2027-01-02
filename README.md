@@ -77,8 +77,8 @@ x64 AppImage를 설치합니다(우분투 24.04에서 확인). `cocoa-plant` 로
 
 ## On your phone · 휴대폰에서
 
-The iPhone app, **Cocoa**, is in App Store review and is planned for January.<br>
-아이폰 앱 **코코아**는 앱스토어 심사 중이며 1월에 나올 예정입니다.
+Get the iPhone app, **Cocoa**, through TestFlight from the iPhone card on [cocoabuilder.app](https://cocoabuilder.app/en/#download). The App Store release is planned for mid-January.<br>
+아이폰 앱 **코코아**는 [cocoabuilder.app](https://cocoabuilder.app/#download)의 iPhone 칸에서 TestFlight로 받을 수 있습니다. 앱스토어에는 1월 중순에 나올 예정입니다.
 
 <table>
 <tr>
